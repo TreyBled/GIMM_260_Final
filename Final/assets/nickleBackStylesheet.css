@@ -1,0 +1,193 @@
+body {
+    padding-top: 20px;
+}
+#navbar-1{
+    width: 100%;
+    height: 10vh;
+    position: fixed;
+    top: 0;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(112, 112, 216);
+    padding: 0 10%;
+    z-index: 1000;
+}
+.container {
+    margin-bottom: 20px;
+}
+
+#nb-con-0, #nb-con-01 {
+    background-color: rgb(196, 211, 223);
+    width: 100%;
+    aspect-ratio: 1/.5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 10%;
+}
+
+#box0, #box01 {
+    background-color: rgb(64, 98, 126);
+    border: 2px solid rgb(115, 169, 213);
+    width: 100%;
+    aspect-ratio: 1/1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 10%;
+}
+
+#box01{
+    background-image: url("luffy_funny.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#box01:hover {
+    background-image: url("luffy_scared.jpg");
+}
+.falling-image {
+    position: absolute;
+    top: -500%; /* Start well above the screen */
+    left: 50%; /* Center horizontally */
+    transform: translateX(-45%);
+    width: 200px;
+    height: 200px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-image: url('Anthony-Ellertson1.jpg.webp'); /* Replace with your image path */
+    transition: top 0.5s ease-out;
+}
+
+/* Image hovers at the top of the container */
+#box0:hover .falling-image {
+    animation: hover-effect 1.5s ease-in-out infinite alternate;
+}
+
+/* Keyframes for hover animation */
+@keyframes hover-effect {
+    0% {
+        top: 0;
+    }
+    100% {
+        top: 10px; /* Slight bounce effect */
+    }
+}
+#nb-con-1 {
+    background-color: #f8d7da;
+    border: 2px solid #f5c6cb;
+    width: 100%;
+}
+
+#nb-con-1 .row {
+    border: 1px solid #f5c6cb;
+    margin-bottom: 10px;
+}
+#nb-con-1 .row .col-sm-6 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    border: 1px solid #f5c6cb;
+    margin-bottom: 10px;
+}
+#sad-nickelback{
+    border-radius: 20px;
+}
+#box1{
+    background-color: #f6e7e9;
+    border: 2px solid #f5c6cb;
+    width: 100%;
+    aspect-ratio: 1/1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+
+}
+#nb-con-2 {
+    background-color: #d4edda;
+    border: 2px solid #c3e6cb;
+    width: 100%;
+}
+
+#nb-con-2 .row {
+    border: 1px solid #c3e6cb;
+    margin-bottom: 10px;
+}
+
+#the-height{
+    background-color: #d4edda;
+    border: 2px solid #c3e6cb;
+    width: 100%;
+    aspect-ratio: 1/1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+#wiki-text{
+    background-color: #d4edda;
+    border: 2px solid #c3e6cb;
+    width: 100%;
+    aspect-ratio: 1/1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+#nb-con-3 {
+    background-color: #d1ecf1;
+    border: 2px solid #bee5eb;
+    width: 100%;
+}
+
+#nb-con-3 .row {
+    border: 1px solid #bee5eb;
+    margin-bottom: 10px;
+    padding: auto;
+}
+#why-1, #why-2, #why-3, #why-4, #why-5{
+    background-color: #d1ecf1;
+    border: 2px solid #bee5eb;
+    width: 100%;
+    aspect-ratio: 1/1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+#realization{
+    background-color: #d1ecf1;
+    border: 2px solid #bee5eb;
+    width: 100%;
+    aspect-ratio: 1/1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+#pause{
+    width: 100%;
+    aspect-ratio: 1/2;
+}
+
+#nb-con-4 {
+    background-color: #fff3cd;
+    border: 2px solid #ffeeba;
+    width: 100%;
+}
+
+#nb-con-4 .row {
+    border: 1px solid #ffeeba;
+    margin-bottom: 10px;
+}
+
+/* Add any additional custom styles here */
